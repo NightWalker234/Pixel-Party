@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8ff" />
+  <title>Pixel Party — pick up & play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,500,0,0" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Pixel Party home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>pixel party<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-actions">
+        <div class="token-pill" title="Pixel Tokens"><span class="material-symbols-rounded">token</span><strong id="token-count">0</strong><small>tokens</small></div>
+        <button class="shop-button" id="shop-button"><span class="material-symbols-rounded">storefront</span> Shop</button>
+        <button class="avatar" id="profile-button" aria-label="Open profile">D</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="welcome-title">
+        <div>
+          <p class="eyebrow">PIXEL PARTY ARCADE</p>
+          <h1 id="welcome-title">Pick a game and<br /><em>start playing.</em></h1>
+          <p class="hero-copy">Each game starts quickly and is easy to pause whenever you need a break.</p>
+        </div>
+        <div class="hero-doodle" aria-hidden="true">
+          <div class="doodle-sun"></div><div class="doodle-star star-one">✦</div><div class="doodle-star star-two">✦</div>
+          <div class="doodle-controller"><span></span><b></b><i></i></div>
+        </div>
+      </section>
+
+      <nav class="game-rail" aria-label="Game shortcuts">
+        <button class="rail-item rail-night" data-play="night"><span class="rail-icon material-symbols-rounded">nightlight</span><span><b>Night Shift</b><small>Survival</small></span><span class="rail-arrow material-symbols-rounded">arrow_outward</span></button>
+        <button class="rail-item rail-sprint" data-play="jump"><span class="rail-icon material-symbols-rounded">rocket_launch</span><span><b>Skyline Sprint</b><small>Platformer</small></span><span class="rail-arrow material-symbols-rounded">arrow_outward</span></button>
+        <button class="rail-item rail-caverns" data-play="mine"><span class="rail-icon material-symbols-rounded">diamond</span><span><b>Cozy Caverns</b><small>Idle mining</small></span><span class="rail-arrow material-symbols-rounded">arrow_outward</span></button>
+      </nav>
+
+      <section class="featured-section" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">GAMES</p><h2 id="featured-title">Choose a game</h2></div></div>
+        <div class="game-grid featured-grid">
+          <article class="game-card night-card" data-game="night">
+            <div class="card-art night-art"><div class="moon"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="city"></div><div class="night-character">◒</div><span class="art-label">NEW</span></div>
+            <div class="card-body"><div class="card-topline"><span class="genre-chip coral">ARENA SURVIVAL</span><span class="time-chip">~ 3 MIN</span></div><h3>Night Shift</h3><p>Stay alive for as many rounds as you can.</p><button class="play-button coral-button" data-play="night">Play now <span>→</span></button></div>
+          </article>
+          <article class="game-card jump-card" data-game="jump">
+            <div class="card-art jump-art"><div class="cloud cloud-c"></div><div class="cloud cloud-d"></div><div class="jump-hills"></div><div class="jump-player"></div><div class="platform platform-a"></div><div class="platform platform-b"></div></div>
+            <div class="card-body"><div class="card-topline"><span class="genre-chip blue">PLATFORMER</span><span class="time-chip">~ 2 MIN</span></div><h3>Skyline Sprint</h3><p>Clear the platforms and try to beat your best distance.</p><button class="play-button blue-button" data-play="jump">Play now <span>→</span></button></div>
+          </article>
+          <article class="game-card mine-card" data-game="mine">
+            <div class="card-art mine-art"><div class="mine-spark spark-a">✦</div><div class="mine-spark spark-b">✦</div><div class="mine-tunnel"></div><div class="mine-cart">▰</div><div class="mine-crystal"></div></div>
+            <div class="card-body"><div class="card-topline"><span class="genre-chip yellow">IDLE SIM</span><span class="time-chip">OFFLINE OK</span></div><h3>Cozy Caverns</h3><p>Mine the cavern yourself while your crew keeps working.</p><button class="play-button yellow-button" data-play="mine">Play now <span>→</span></button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="more-section" aria-labelledby="more-title"><div class="section-heading"><div><p class="eyebrow">MORE GAMES</p><h2 id="more-title">Coming soon</h2></div></div><div class="mini-grid"><button class="mini-card"><span class="mini-icon mini-pairs material-symbols-rounded">join</span><span><strong>Pair Up</strong><small>Coming soon</small></span><span class="mini-arrow material-symbols-rounded">arrow_outward</span></button><button class="mini-card"><span class="mini-icon mini-words material-symbols-rounded">text_fields</span><span><strong>Word Zip</strong><small>Coming soon</small></span><span class="mini-arrow material-symbols-rounded">arrow_outward</span></button><button class="mini-card"><span class="mini-icon mini-cards material-symbols-rounded">style</span><span><strong>Card Flip</strong><small>Coming soon</small></span><span class="mini-arrow material-symbols-rounded">arrow_outward</span></button></div></section>
+    </main>
+    <footer><span>pixel party<span class="brand-dot">.</span></span><span>Three games, saved locally.</span><span>v1.0 · <button id="shortcuts-button">shortcuts</button></span></footer>
+  </div>
+
+  <div class="modal-backdrop" id="game-modal" aria-hidden="true"><div class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="game-topbar"><button class="close-modal" id="close-modal" aria-label="Close game">×</button><div class="modal-heading"><span class="modal-kicker" id="modal-kicker">NIGHT SHIFT</span><h2 id="modal-title">Night Shift</h2><p id="modal-instructions">Survive as many rounds as you can.</p></div><div class="game-key-hint" id="game-key-hint">ESC to exit</div></div><div class="play-area" id="play-area"></div><div class="modal-footer"><span id="modal-status">Ready when you are.</span><button class="modal-action" id="modal-action">Start round <span>→</span></button></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="shop-backdrop" id="shop-modal" aria-hidden="true"><section class="shop-panel" role="dialog" aria-modal="true" aria-labelledby="shop-title"><button class="shop-close" id="shop-close" aria-label="Close shop">×</button><p class="eyebrow">PIXEL PARTY SHOP</p><h2 id="shop-title">Use your tokens to customize the arcade</h2><p class="shop-copy">Earn tokens in each game and exchange them for themes and skins.</p><div class="shop-balance"><span class="material-symbols-rounded">token</span><strong id="shop-token-count">0</strong> tokens available</div><div class="shop-items" id="shop-items"></div></section></div>
+  <script src="script.js"></script>
+</body>
+</html>
